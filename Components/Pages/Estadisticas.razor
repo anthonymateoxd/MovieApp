@@ -1,0 +1,50 @@
+﻿@page "/estadisticas"
+@using MovieApp.Services
+@inject IPeliculaService PeliculaService
+
+<PageTitle>Estadísticas</PageTitle>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Estadísticas de Películas</h2>
+        <a href="/peliculas" class="btn btn-outline-primary">Volver al Catálogo</a>
+    </div>
+
+    @{
+        var (total, favoritas, promedio) = PeliculaService.ObtenerEstadisticas();
+    }
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h3 class="card-title text-primary">@total</h3>
+                    <p class="card-text">Total de Películas</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h3 class="card-title text-warning">@favoritas</h3>
+                    <p class="card-text">Películas Favoritas</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h3 class="card-title text-success">@promedio</h3>
+                    <p class="card-text">Promedio de Calificación</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (total == 0)
+    {
+        <div class="alert alert-warning mt-4">
+            No hay películas registradas. <a href="/pelicula-nueva">Agrega la primera película</a>.
+        </div>
+    }
+</div>

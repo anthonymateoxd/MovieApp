@@ -1,0 +1,81 @@
+﻿@page "/pelicula-nueva"
+@using MovieApp.Models
+@using MovieApp.Services
+@inject IPeliculaService PeliculaService
+@inject NavigationManager Navigation
+
+<PageTitle>Nueva Película</PageTitle>
+
+<div class="container mt-4">
+    <h2>Agregar Nueva Película</h2>
+
+    <EditForm Model="@nuevaPelicula" OnValidSubmit="GuardarPelicula" FormName="nuevaPeliculaForm" class="mt-4">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="row">
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <label for="titulo" class="form-label">Título *</label>
+                    <InputText id="titulo" @bind-Value="nuevaPelicula.Titulo" class="form-control" />
+                    <ValidationMessage For="@(() => nuevaPelicula.Titulo)" />
+                </div>
+
+                <div class="mb-3">
+                    <label for="genero" class="form-label">Género *</label>
+                    <InputText id="genero" @bind-Value="nuevaPelicula.Genero" class="form-control" />
+                    <ValidationMessage For="@(() => nuevaPelicula.Genero)" />
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <label for="año" class="form-label">Año</label>
+                    <InputNumber id="año" @bind-Value="nuevaPelicula.Año" class="form-control" />
+                    <ValidationMessage For="@(() => nuevaPelicula.Año)" />
+                </div>
+
+                <div class="mb-3">
+                    <label for="calificacion" class="form-label">Calificación (0-10)</label>
+                    <InputNumber id="calificacion" @bind-Value="nuevaPelicula.Calificacion" class="form-control" />
+                    <ValidationMessage For="@(() => nuevaPelicula.Calificacion)" />
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <button type="submit" class="btn btn-primary me-2">Guardar Película</button>
+            <button type="button" class="btn btn-secondary" @onclick="LimpiarFormulario">Limpiar</button>
+            <a href="/peliculas" class="btn btn-outline-secondary ms-2">Ver Catálogo</a>
+        </div>
+    </EditForm>
+</div>
+
+@code {
+    private Pelicula nuevaPelicula = new();
+
+    protected override void OnInitialized()
+    {
+        // Inicializar valores por defecto
+        nuevaPelicula.Año = DateTime.Now.Year;
+        nuevaPelicula.Calificacion = 5;
+    }
+
+    private void GuardarPelicula()
+    {
+        PeliculaService.AgregarPelicula(nuevaPelicula);
+        LimpiarFormulario();
+
+        // Opcional: Mostrar mensaje de éxito
+        // Navigation.NavigateTo("/peliculas");
+    }
+
+    private void LimpiarFormulario()
+    {
+        nuevaPelicula = new Pelicula
+            {
+                Año = DateTime.Now.Year,
+                Calificacion = 5
+            };
+    }
+}

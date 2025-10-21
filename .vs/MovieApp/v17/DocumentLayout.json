@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\MovieApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\components\\pages\\peliculanueva.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:components\\pages\\peliculanueva.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\components\\pages\\peliculas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:components\\pages\\peliculas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\models\\peliculavalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:models\\peliculavalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\components\\pages\\estadisticas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:components\\pages\\estadisticas.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\components\\peliculacard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:components\\peliculacard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\services\\peliculaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:services\\peliculaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|d:\\c#\\movieapp\\services\\ipeliculaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD03F0B9-987E-479F-B85F-39816D7B6457}|MovieApp.csproj|solutionrelative:services\\ipeliculaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "D:\\C#\\MovieApp\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-21T04:44:58.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "D:\\C#\\MovieApp\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T04:44:13.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PeliculaValidation.cs",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Models\\PeliculaValidation.cs",
+              "RelativeDocumentMoniker": "Models\\PeliculaValidation.cs",
+              "ToolTip": "D:\\C#\\MovieApp\\Models\\PeliculaValidation.cs",
+              "RelativeToolTip": "Models\\PeliculaValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:34:24.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\C#\\MovieApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:18:05.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\C#\\MovieApp\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T04:15:32.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\C#\\MovieApp\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T04:14:20.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Estadisticas.razor",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Components\\Pages\\Estadisticas.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Estadisticas.razor",
+              "ToolTip": "D:\\C#\\MovieApp\\Components\\Pages\\Estadisticas.razor",
+              "RelativeToolTip": "Components\\Pages\\Estadisticas.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwDEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T04:13:31.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Peliculas.razor",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Components\\Pages\\Peliculas.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Peliculas.razor",
+              "ToolTip": "D:\\C#\\MovieApp\\Components\\Pages\\Peliculas.razor",
+              "RelativeToolTip": "Components\\Pages\\Peliculas.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T04:13:12.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PeliculaNueva.razor",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Components\\Pages\\PeliculaNueva.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\PeliculaNueva.razor",
+              "ToolTip": "D:\\C#\\MovieApp\\Components\\Pages\\PeliculaNueva.razor",
+              "RelativeToolTip": "Components\\Pages\\PeliculaNueva.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T04:12:52.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PeliculaCard.razor",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Components\\PeliculaCard.razor",
+              "RelativeDocumentMoniker": "Components\\PeliculaCard.razor",
+              "ToolTip": "D:\\C#\\MovieApp\\Components\\PeliculaCard.razor",
+              "RelativeToolTip": "Components\\PeliculaCard.razor",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T04:12:29.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PeliculaService.cs",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Services\\PeliculaService.cs",
+              "RelativeDocumentMoniker": "Services\\PeliculaService.cs",
+              "ToolTip": "D:\\C#\\MovieApp\\Services\\PeliculaService.cs",
+              "RelativeToolTip": "Services\\PeliculaService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:11:24.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPeliculaService.cs",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Services\\IPeliculaService.cs",
+              "RelativeDocumentMoniker": "Services\\IPeliculaService.cs",
+              "ToolTip": "D:\\C#\\MovieApp\\Services\\IPeliculaService.cs",
+              "RelativeToolTip": "Services\\IPeliculaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:11:05.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pelicula.cs",
+              "DocumentMoniker": "D:\\C#\\MovieApp\\Models\\Pelicula.cs",
+              "RelativeDocumentMoniker": "Models\\Pelicula.cs",
+              "ToolTip": "D:\\C#\\MovieApp\\Models\\Pelicula.cs",
+              "RelativeToolTip": "Models\\Pelicula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:10:35.896Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 319,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 319,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
